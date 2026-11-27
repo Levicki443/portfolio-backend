@@ -1,0 +1,12 @@
+# Dépendances
+node_modules/
+
+# Fichiers d'environnement et secrets (ne jamais commiter)
+.env
+.env.*
+!.env.example
+
+# Logs et OS
+npm-debug.log*
+.DS_Store
+Thumbs.db
